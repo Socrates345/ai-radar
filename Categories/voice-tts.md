@@ -9,6 +9,10 @@ Zyphra's Apache-2.0 sparse-MoE TTS (800M total, 100M active) with zero-shot voic
 Higurashi's Apache-2.0 full-duplex speech-to-speech model that listens and talks at the same time and handles interruptions and backchannels, in 9 languages; needs ~12 GB of VRAM at BF16 and is released as a pretrained base model.
 #### [Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime) — `11.2026` — `open-source` `local`
 Apache-2.0 full-duplex voice model (32B brain, Tag, Flash and E2E builds) that picks up tone, stress and emotion, with zero-shot voice cloning from a 3–10 s clip; needs an 80 GB GPU, or 32 GB for the 4-bit Flash build.
+#### [Microsoft MAI Realtime 1](https://microsoft.ai/news/introducing-mai-realtime-1/) — `11.2026` — `online` `api` `paid`
+Microsoft AI's first speech-to-speech model for real-time voice agents, which handles interruptions and background noise and hands hard turns to a stronger reasoning model; from $0.01 per audio minute, compatible with the OpenAI Realtime API, in limited preview on Foundry.
+#### [Fish Audio Live 3](https://fish.audio/live3/) — `11.2026` — `online` `api` `paid`
+Fish Audio's full-duplex real-time voice model for voice agents (support calls, bookings, drive-throughs) that you can talk over and interrupt, with voices in 30+ languages; $0.035 per minute until 31.12.2026 (then $0.07), $5 free credit, through their platform, API and Web SDK, no open weights.
 #### [Dessa](https://block.xyz/dessa) — `10.2026` — `local`
 Block's full-duplex speech-to-speech conversational model, trained only on human speech (no text or pretrained models), that listens and talks at the same time; runs locally on a MacBook Pro M4 Max or better; waitlist only for now.
 #### [Fish Audio Drama 3](https://huggingface.co/fishaudio/drama-3) — `10.2026` — `local` `api`
@@ -87,6 +91,8 @@ Lightweight open-source TTS model (82M parameters).
 Generate a video of yourself speaking in 100+ languages from a single recording.
 
 ### Speech-to-Text & Transcription
+#### [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) — `11.2026` — `open-source` `local` `free`
+Inworld's Apache-2.0 speech denoiser that strips background noise, music and other voices at 48 kHz, as an offline model plus a streaming one with 63 ms of algorithmic latency; runs on CUDA, Apple silicon or CPU.
 #### [Whistle](https://cactuscompute.com/blog/whistle) — `10.2026` — `open-source` `local` `free`
 Cactus Compute's 16.9MB single-file speech-to-text model for phones, wearables, and microcontrollers — CPU-only, 7 languages, word-level timestamps, 11ms to first token; 8.6x smaller than Whisper Base while beating it on LibriSpeech. Shares Needle 3's runtime, so audio can feed tool calls directly.
 #### [Underdog Bark 3.0](https://underdog.ai/bark) — `10.2026` — `open-source` `local` `free`

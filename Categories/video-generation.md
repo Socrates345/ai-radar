@@ -3,6 +3,8 @@
 > Personal selection of the best video generation tools at their respective release dates. Sorted newest first within each section.
 
 ### Text-to-Video
+#### [Dreamverse Harness](https://github.com/fastvideo-project/dreamverse-harness) — `11.2026` — `open-source` `local` `free`
+Hao AI Lab's MIT-licensed agent harness for making films locally on FastVideo: an agent breaks down the script, locks character references, plans shots and schedules them across models, all on a canvas and timeline with versioned undo/redo, and you can plug in your own models through provider plugins.
 #### [Kling 4.0](https://kling.ai/) — `10.2026` — `online`
 Kuaishou's video model update with single clips up to 30 s, 4K/1080p 10-bit HDR output and up to 15 multimodal references, plus a faster Flash variant. *(supersedes Kling 3.0)*
 #### [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) — `08.2026` — `open-source` `local` `free`
@@ -87,6 +89,10 @@ Post-training technique to significantly accelerate video generation, especially
 Luma AI's video generation and modification platform; standout tool for editing workflows.
 
 ### Image-to-Video
+#### [LongCat-Video-Avatar 1.6](https://github.com/meituan-longcat/LongCat-Video) — `11.2026` — `open-source` `local`
+Meituan LongCat's audio-driven avatar model built on LongCat-Video: one photo plus an audio track becomes a talking video with natural expressions, lip sync and hand/body motion, with less error build-up over long takes than 1.5; weights on Hugging Face.
+#### [HeyGen Avatar 6](https://www.heygen.com/research/avatar-6-model) — `11.2026` — `online`
+HeyGen's photo-to-talking-video model with no length limit (demos run 25–28 minutes in one continuous generation) at native 2K, plus gesture prompts, multi-speaker dialogue and word-level edits of existing talking videos. *(supersedes Heygen Avatar IV)*
 #### [VanAsT](https://hyunsoocha.github.io/vanast/) — `04.2026` — `open-source` `research`
 Virtual try-on with full human image animation.
 #### [WildActor](https://wildactor.github.io/) — `03.2026` — `open-source` `research`
@@ -101,8 +107,6 @@ Inserts arbitrary objects in motion into an existing video from an image referen
 Generates infinite audio-driven talking-head video from a single image.
 #### [Large Performance Model](https://large-performance-model.github.io/) — `07.2025` — `open-source` `research`
 Generates full conversational avatar video from an image input.
-#### [Heygen Avatar IV](https://www.heygen.com/) — `06.2025` — `online` `paid`
-One photo + one script = lip-synced video in your voice, available in 100+ languages.
 #### [HunyuanVideo Avatar](https://hunyuanvideo-avatar.github.io/) — `05.2025` — `open-source` `research`
 Tencent's top-tier avatar animation model.
 #### [SkyReels A2](https://skyworkai.github.io/skyreels-a2.github.io/) — `05.2025` — `open-source` `research`
@@ -117,6 +121,8 @@ NVIDIA research model for image-to-3D controllable video generation.
 Production API for MiniMax image-to-video generation.
 
 ### Live & Streaming Video
+#### [Apple FastFrames](https://github.com/apple-aiml-research/ml-fastframes) — `11.2026` — `open-source` `research`
+Apple's autoregressive video diffusion models (FastFrames-S 1.3B, FastFrames-L 14B) that generate 480p video at interactive latency (36 ms per frame for the 1.3B model on one B200), by swapping KV-cache updates and VAE decoding for lightweight alternatives; paper arXiv 2611.23226.
 #### [LeapTalk](https://zhangrongxiang.github.io/leaptalk-page/) — `08.2026` — `open-source` `local` `research`
 Academic real-time talking-head generation — up to 200 FPS in a single diffusion step, runs on a single H200 GPU.
 #### [Wan Streamer](https://www.alibabacloud.com/blog/wan-streamer-a-native-streaming-model-for-real-time-audio-visual-conversation_603376) — `research`
@@ -131,6 +137,8 @@ Live streaming AI diffusion video model.
 DeepMind's next interactive world model, adding native audio (ambient sound and dialogue), better photorealism and movement, and Gemini-guided real-time steering; trusted-tester preview, with a waitlist for AI Ultra and the Gemini API. *(supersedes Genie 3)*
 #### [Matrix-Game 4.0](https://github.com/SkyworkAI/Matrix-Game) — `10.2026` — `open-source` `research`
 Skywork's real-time playable game-world system: a game engine tracks state and renders low-poly proxies, and a few-step causal video model turns them into consistent frames on a single consumer GPU; weights on Hugging Face.
+#### [Hy-Nomas](https://huggingface.co/tencent/Hy-Nomas) — `10.2026` — `open-source` `research`
+Tencent Hunyuan's Apache-2.0 interactive video world model (8B, 720p, 8-step) that you keep steering mid-generation with text and camera moves in 5-second segments, looking back over what it already made so the world stays consistent; weights, inference and training code released, plus a 280-case benchmark.
 #### [InSpatio-World 1.5](https://github.com/inspatio/inspatio-world-v1.5) — `09.2026` — `open-source` `local` `free`
 InSpatio's real-time, camera-controllable 4D world model (1.3B params, Apache-2.0) — explores a scene along a live-steered camera path from a single image, multiple images, a panorama, or a video; 24 FPS on a single GPU, top real-time model on the WorldScore-Dynamic leaderboard.
 #### [WorldCrafter](https://github.com/TencentARC/WorldCrafter) — `09.2026` — `open-source` `research`
@@ -149,4 +157,4 @@ Single-stream architecture for fast audio-video generative human content.
 Generates dynamic human scenes using a multimodality-conditioned framework supporting audio, video, and image inputs.
 
 > **Entries moved to other files:** Google Whisk, Nano Banana 2 → `image-generation.md` *(image models, not video)* · WildDet3D, WorldLabs, Genie 2 → `3d-tools.md` · MV-Adapter, FLOAT → `image-generation.md` · FLUX Kontext LoRA → `image-editing-design.md` · Remotion → `general-tools.md` · STAR, SVFR, VideoAnyDoor, TrajectoryVrafter, TurboDiffusion, KREA AI, Edit-Yourself → `video-editing.md` · Civitai → `finetuning-lora.md`
-> **Removed (superseded):** Kling 3.0 (4.0 exists) · Genie 3 (Genie 4 exists) · Gemini Omni (Gemini Omni 1.2 Flash exists)
+> **Removed (superseded):** Kling 3.0 (4.0 exists) · Genie 3 (Genie 4 exists) · Gemini Omni (Gemini Omni 1.2 Flash exists) · Heygen Avatar IV (HeyGen Avatar 6 exists)

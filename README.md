@@ -107,7 +107,7 @@ Review is the same as for `/scout`: prune, then merge. Picks you delete are reme
 
 `/videos learn` bootstraps the profile from history. It goes through the past two years of **weekly AI news episodes** from both channels (tutorials and reviews are ignored), up to your last merge. It checks which mentioned tools ended up in `Categories/` (`.claude/scripts/history_match.py`) and proposes keep-rate rules for the profile, with the last 6 months weighted over older history. Nothing is applied without your OK. Re-run it now and then; it only looks at episodes newer than the last learn run.
 
-Setup, once: `python3 -m venv .claude/venv && .claude/venv/bin/pip install yt-dlp youtube-transcript-api`. Auto-pulling new news episodes from both channels is on (`autoPull.enabled` in `radar-data/videos-state.json`); pasted links are still processed, and a video pasted twice, or pasted and also auto-pulled, is processed once.
+Setup, once: `python3 -m venv .claude/venv && .claude/venv/bin/pip install yt-dlp youtube-transcript-api`. Auto-pulling every new upload from both channels (news, reviews, tutorials, shorts) is on (`autoPull.enabled` in `radar-data/videos-state.json`); pasted links are still processed, and a video pasted twice, or pasted and also auto-pulled, is processed once.
 
 ### Weekly run
 
@@ -115,7 +115,7 @@ Both steps also run by themselves every Sunday, on this PC, in the dev container
 
 | When | What runs | Your phone gets |
 | --- | --- | --- |
-| Sunday 09:00 | `/videos`: new weekly news episodes from both channels, plus anything under `## Queue` | "AI Radar: review new inputs.md", with the number of picks |
+| Sunday 09:00 | `/videos`: every new upload from both channels, plus anything under `## Queue` | "AI Radar: review new inputs.md", with the number of picks |
 | Before 18:00 | You review `new inputs.md`: delete what you don't want, add your own links. Done early? Double-click `deploy\windows\merge-now.cmd` | |
 | Sunday 18:00 | `/merge` of whatever is left in `new inputs.md` (nothing to do if merge-now already ran) | "AI Radar merge: done", with counts |
 

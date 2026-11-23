@@ -79,6 +79,8 @@ Add and control realistic lighting in existing video footage.
 Video inpainting — remove regions from video with diffusion-based filling.
 #### [KREA AI](https://www.krea.ai/) — `online` `freemium`
 Real-time AI video editing with live preview of AI-applied effects.
+#### [Simulon](https://simulon.com/) — `online` `freemium`
+Phone app (iOS and Android) that puts 3D characters into your real room through the camera: you record a take and the cloud re-renders the shot so the character reacts to your hands, objects and speech; 100 one-time free credits, then $14.99 or $39.99 a month.
 
 ### Video Quality Enhancement
 #### [SoL-Refiner](https://github.com/NVlabs/Sana/tree/sol-engine/models/sol-refiner) — `09.2026` — `open-source` `research`

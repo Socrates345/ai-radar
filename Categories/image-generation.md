@@ -9,6 +9,10 @@ MiniMax's 33.1B open-weights image model from the H3 family, with generation and
 OpenAI's image engine update, which adds animated GIF generation and editing, SVG export and image markup for precise edits, with ~50% faster generation; the API ships Flare (speed) and Sunburst (quality). *(supersedes ChatGPT Images 2.5 / GPT-Image-2.5)*
 #### [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) — `11.2026` — `online` `api`
 ByteDance Seed's image model update, with untouched regions kept stable across up to 100 editing rounds, native RGBA/transparent output and better small-text rendering; on Dreamina, CapCut and BytePlus. *(supersedes Seedream 5.0)*
+#### [Microsoft MAI Image 2.7](https://microsoft.ai/news/introducing-mai-image-2-7/) — `11.2026` — `online` `api`
+Microsoft AI's image generation and editing model, with a cheaper Flash tier, fine-grained edits that stay consistent across rounds and transparent-background output; #1 on Artificial Analysis image editing at launch, about $35 per 1,000 images (Flash ~$10) on Foundry, fal and OpenRouter. *(supersedes Microsoft MAI-Image-2.5)*
+#### [Kling Image 4.0](https://kling.ai/blog/kling-image-4-stunningly-realistic-sharp-precise) — `11.2026` — `online` `api`
+Kuaishou's image model with native 8K output, up to 2,000 characters of in-image text with 70+ preset fonts, and a series mode that makes up to 10 coordinated images from one prompt; in Kling Creative Studio and via API.
 #### [FLUX 3 Image](https://bfl.ai/models/flux-3-image) — `10.2026` — `online` `api` `paid`
 Black Forest Labs' image side of the FLUX 3 family — native 4K output, layouts composed from JSON bounding boxes, up to 10 reference images, and multi-turn edits that leave every untouched pixel unchanged; commercial weights available now, open-weight version announced but not yet released.
 #### [FLUX 3 Image Klein](https://huggingface.co/collections/black-forest-labs/flux-3-image-klein) — `10.2026` — `open-source` `local`
@@ -27,8 +31,6 @@ Meta Superintelligence Labs' first image generation/editing model, agentic by de
 Alibaba Qwen's third-generation image model accepting up to 4,500-token prompts for single-pass generation of complex layouts, dense infographics, and legible small text across 12 languages.
 #### [Ideogram 4.0](https://github.com/ideogram-oss/ideogram4) — `06.2026` — `open-source` `local` `free`
 Ideogram's first open-weight model (9.3B-param DiT); ranked #1 open-weight and #2 overall (behind GPT-Image-2) in independent quality evaluations. *(supersedes Ideogram)*
-#### [Microsoft MAI-Image-2.5](https://microsoft.ai/news/introducing-mai-image-2-5/) — `06.2026` — `online` `paid`
-Microsoft Superintelligence team's image generation/editing model; #3 on Arena's text-to-image leaderboard and #2 on image-editing, with strong facial-identity preservation across edits.
 #### [PixelDiT](https://huggingface.co/Comfy-Org/PixelDiT/tree/main) — `06.2026` — `open-source` `local` `free`
 Pixel-space diffusion model for high-resolution (4K) image generation/upscaling, distributed as ComfyUI checkpoints.
 #### [Krea 2](https://www.krea.ai/krea-2-open-source) — `05.2026` — `open-source` `local` `free`
@@ -100,4 +102,4 @@ Universal detector for AI-generated images — identifies synthetic content acro
 
 > **Entries moved to other files:** MagicQuill, DyPE (ComfyUI node), Higgsfield Steal, Facepoke → `image-editing-design.md` · arena.ai → `general-tools.md` *(image model comparison arena)*
 > **Incoming from other files:** Nano Banana 2, NanoBanana Pro → from `video-generation.md`/`image-editing-design.md` *(both are image models, not video/upscaling)*
-> **Removed (superseded):** Seedream 3.0, Seedream 4.0 (5.0 exists) · Imagen 3 (4 exists) · FLUX 1.0 · GPT-4o images early note / ChatGPT Images 2.0 (2.5 exists) · Ideogram (Ideogram 4.0 exists) · reve.art/2.0 (2.1 exists) · FLUX.2 Klein (FLUX 3 Image Klein exists) · ChatGPT Images 2.5 / GPT-Image-2.5 (ChatGPT Images 2.6 / GPT-Image-2.6 exists) · Seedream 5.0 (Seedream 5.5 exists)
+> **Removed (superseded):** Seedream 3.0, Seedream 4.0 (5.0 exists) · Imagen 3 (4 exists) · FLUX 1.0 · GPT-4o images early note / ChatGPT Images 2.0 (2.5 exists) · Ideogram (Ideogram 4.0 exists) · reve.art/2.0 (2.1 exists) · FLUX.2 Klein (FLUX 3 Image Klein exists) · ChatGPT Images 2.5 / GPT-Image-2.5 (ChatGPT Images 2.6 / GPT-Image-2.6 exists) · Seedream 5.0 (Seedream 5.5 exists) · Microsoft MAI-Image-2.5 (MAI Image 2.7 exists)

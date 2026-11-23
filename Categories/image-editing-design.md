@@ -3,12 +3,14 @@
 > Personal selection of the best image editing tools, design platforms, and visual AI utilities. Sorted newest first within each section.
 
 ### Image Editing
+#### [Ideogram 4.6](https://ideogram.ai/models/4.6/) — `11.2026` — `online` `api`
+Ideogram's multi-turn image editing and generation model, now with native 4K output (not upscaled), up to five reference images and masked Precise Edit, ranked #1 on Rapidata's multi-step image edit benchmark; app and API only, while the open-weight text-to-image model remains Ideogram 4.0 in `image-generation.md`. *(supersedes Ideogram 4.5)*
+#### [Bria RMBG 3.0](https://huggingface.co/briaai/RMBG-3.0) — `11.2026` — `open-source` `local`
+Bria's third-generation background remover, an 8B model built on Fibo 2.0 that outputs a soft alpha matte in 4 diffusion steps; gated weights under CC BY-NC 4.0 (non-commercial), needing roughly 32 GB+ of GPU memory.
 #### [Krea 3](https://www.krea.ai/blog/introducing-krea-3) — `10.2026` — `online` `api` `paid`
 Krea's natural-language image-editing model that changes only the requested elements, with most edits in under 8 seconds at native 2K ($0.06 per image); closed, unlike the open Krea 2 in `image-generation.md`.
 #### [Fibo 2.0](https://huggingface.co/briaai/Fibo-2.0-dev) — `10.2026` — `open-source` `local`
 BRIA's 8B open image editor and generator (non-distilled dev base for fine-tuning) with multi-reference editing of up to four images; CC BY-NC 4.0, non-commercial only.
-#### [Ideogram 4.5](https://ideogram.ai/models/4.5/) — `09.2026` — `online` `api`
-Ideogram's precision edit model built for multi-turn editing — copies untouched pixels straight from the source and supports masked edits, avoiding the artifact buildup, pixel shifts, and color drift of repeated edits; hosted/API only for now, open weights announced. The open-weight text-to-image model remains Ideogram 4.0 in `image-generation.md`.
 #### [Lucida](https://github.com/egeorcun/lucida) — `07.2026` — `open-source` `local` `free`
 BiRefNet fine-tune for background removal that preserves glass, camouflage, text, glow, and line art where general-purpose removers fail.
 #### [ReDesign](https://github.com/jintae-00/ReDesign) — `06.2026` — `open-source` `research`
@@ -107,3 +109,4 @@ AI-assisted design platform for creating graphics and compositions.
 AI-native UI and product design generation from text prompts.
 
 > **Entries moved to other files:** PartCrafter → `3d-tools.md` *(image to 3D mesh)* · DaVinci Resolve AI → `video-editing.md` *(video software)* · Sana (NVIDIA) → `image-generation.md` *(4K image gen)* · v0, replicate, fal.ai → `general-tools.md` · NanoBanana Pro → `image-generation.md` *(full gen/edit model, not primarily an upscaler; date corrected 06.2025 → 11.2025)*
+> **Removed (superseded):** Ideogram 4.5 (Ideogram 4.6 exists)
