@@ -83,6 +83,8 @@ Real-time AI video editing with live preview of AI-applied effects.
 Phone app (iOS and Android) that puts 3D characters into your real room through the camera: you record a take and the cloud re-renders the shot so the character reacts to your hands, objects and speech; 100 one-time free credits, then $14.99 or $39.99 a month.
 
 ### Video Quality Enhancement
+#### [Kandinsky Video SR 2.0](https://github.com/kandinskylab/kandinsky-video-sr) — `11.2026` — `open-source` `local`
+Kandinsky Lab's tiled video super-resolution (×2, ×2.25 or ×4 for clips up to 15 s), shipped as a distilled 2.0 model with ComfyUI support; about 17.5 GB in total.
 #### [SoL-Refiner](https://github.com/NVlabs/Sana/tree/sol-engine/models/sol-refiner) — `09.2026` — `open-source` `research`
 NVIDIA's one-step video refiner (Sana family) — upscales low-resolution output from diverse base generators (LTX-2.5, MiniMax-H3, Wan, HunyuanVideo…) to 4K in a single denoising step, 1.6–27x faster than generating at target resolution; introduces Refiner-Bench.
 #### [RelayVSR](https://github.com/kopperx/RelayVSR) — `09.2026` — `open-source` `research`

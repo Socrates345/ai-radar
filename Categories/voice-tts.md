@@ -127,6 +127,8 @@ Natural conversational AI with customizable roles and voices.
 NVIDIA's fully open-source transcription model — transcribes 60 minutes of audio in under 1 second.
 
 ### Translation
+#### [Hy-MT3](https://github.com/Tencent-Hunyuan/Hy-MT3) — `11.2026` — `open-source` `local`
+Tencent Hunyuan's open translation models for 102 languages (1.8B, 7B and 30B-A3B, plus FP8 and GGUF builds), with control over tone, style and terminology and tuning for video game localization. *(supersedes Hunyuan MT (HY-MT) and HY-MT 1.5)*
 #### [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) — `10.2026` — `open-source` `local`
 Tencent Hunyuan's real-time simultaneous Chinese↔English speech translation (30B-A3B) that outputs translated text and speech, with optional real-time voice cloning.
 #### [Gemini 3.5 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/) — `06.2026` — `online` `freemium`
@@ -139,12 +141,8 @@ OpenAI's live speech translation model — translates from 70+ input languages i
 Dubs videos into other languages while preserving speaker identity and lip synchronization — audio-visual diffusion adapted with LoRA; presented at SIGGRAPH 2026.
 #### [TinyAya](https://huggingface.co/CohereForAI/tiny-aya) — `03.2026` — `open-source`
 Small multimodal translation model.
-#### [Hunyuan MT (HY-MT)](https://github.com/Tencent-Hunyuan/HY-MT) — `01.2026` — `open-source` `free`
-Tencent's top-tier multilingual translation model at release.
-#### [HY-MT 1.5](https://huggingface.co/tencent/HY-MT1.5-1.8B) — `01.2026` — `open-source` `local` `free`
-Compact 1.8B version of Tencent's HY-MT translation model.
 #### [Higgs Audio v2](https://www.boson.ai/blog/higgs-audio-v2) — `07.2025` — `online`
 Real-time speech-to-speech translation — speak in one language, be heard in another.
 
-> **Removed (superseded):** ElevenLabs v1/v2/v3 (v4 exists) · IndexTTS2 (2.5 exists) · MAI-Transcribe-1 (2 exists) · Qwen3.5 LiveTranslate (3.8 exists) · Audio8-TTS-Preview-0.1b (Audio8-TTS-Realistic-Air exists) · Zonos (ZONOS3-Mini exists)
+> **Removed (superseded):** ElevenLabs v1/v2/v3 (v4 exists) · IndexTTS2 (2.5 exists) · MAI-Transcribe-1 (2 exists) · Qwen3.5 LiveTranslate (3.8 exists) · Audio8-TTS-Preview-0.1b (Audio8-TTS-Realistic-Air exists) · Zonos (ZONOS3-Mini exists) · Hunyuan MT (HY-MT) (Hy-MT3 exists) · HY-MT 1.5 (Hy-MT3 exists)
 > **Moved:** Seaweed 7B → `video-generation.md` *(video generation model, not audio)*

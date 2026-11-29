@@ -13,14 +13,14 @@ ByteDance Seed's image model update, with untouched regions kept stable across u
 Microsoft AI's image generation and editing model, with a cheaper Flash tier, fine-grained edits that stay consistent across rounds and transparent-background output; #1 on Artificial Analysis image editing at launch, about $35 per 1,000 images (Flash ~$10) on Foundry, fal and OpenRouter. *(supersedes Microsoft MAI-Image-2.5)*
 #### [Kling Image 4.0](https://kling.ai/blog/kling-image-4-stunningly-realistic-sharp-precise) — `11.2026` — `online` `api`
 Kuaishou's image model with native 8K output, up to 2,000 characters of in-image text with 70+ preset fonts, and a series mode that makes up to 10 coordinated images from one prompt; in Kling Creative Studio and via API.
+#### [Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) — `11.2026` — `open-source` `free`
+inclusionAI's 6B MIT-licensed text-to-image model for design work (UI drafts, e-commerce hero images, layouts) with better composition, lighting and text rendering, #1 among open-weight models on Artificial Analysis at release; validated on an 80 GB GPU at 2048×2048. *(supersedes Ming-Image-0.1-Design)*
 #### [FLUX 3 Image](https://bfl.ai/models/flux-3-image) — `10.2026` — `online` `api` `paid`
 Black Forest Labs' image side of the FLUX 3 family — native 4K output, layouts composed from JSON bounding boxes, up to 10 reference images, and multi-turn edits that leave every untouched pixel unchanged; commercial weights available now, open-weight version announced but not yet released.
 #### [FLUX 3 Image Klein](https://huggingface.co/collections/black-forest-labs/flux-3-image-klein) — `10.2026` — `open-source` `local`
 Black Forest Labs' 5.6B open-weights semantic image editor and generator, with natural-language editing, bounding-box placement and up to 4K output, on a single consumer GPU. *(supersedes FLUX.2 Klein)*
 #### [MOSS-Image](https://github.com/OpenMOSS/MOSS-Image) — `10.2026` — `open-source` `local` `free`
 OpenMOSS's 5B Apache-2.0 text-to-image model, strong at anime and game scenes and lightly filtered, with Comfy-Org ComfyUI packaging and a quantized variant that runs in about 4 GB of VRAM.
-#### [Ming-Image-0.1-Design](https://github.com/inclusionAI/Ming-Image) — `09.2026` — `open-source` `free`
-inclusionAI's 6B MIT-licensed text-to-image model specialized in text-rich designs — UI mockups, infographics, posters — with native RGBA/transparent output at up to 2K; needs an ~80GB GPU.
 #### [Qwen-Image-2.1](https://github.com/QwenLM/Qwen-Image-2.1) — `09.2026` — `open-source` `local` `free`
 Alibaba's 7B open-weight unified image generation/editing model — native transparency (RGBA), up to 10-reference-image editing, 2K output; runs locally on consumer hardware. Research license only, not for commercial use.
 #### [Reve 2.1](https://reve.art/) — `07.2026` — `online`
@@ -102,4 +102,4 @@ Universal detector for AI-generated images — identifies synthetic content acro
 
 > **Entries moved to other files:** MagicQuill, DyPE (ComfyUI node), Higgsfield Steal, Facepoke → `image-editing-design.md` · arena.ai → `general-tools.md` *(image model comparison arena)*
 > **Incoming from other files:** Nano Banana 2, NanoBanana Pro → from `video-generation.md`/`image-editing-design.md` *(both are image models, not video/upscaling)*
-> **Removed (superseded):** Seedream 3.0, Seedream 4.0 (5.0 exists) · Imagen 3 (4 exists) · FLUX 1.0 · GPT-4o images early note / ChatGPT Images 2.0 (2.5 exists) · Ideogram (Ideogram 4.0 exists) · reve.art/2.0 (2.1 exists) · FLUX.2 Klein (FLUX 3 Image Klein exists) · ChatGPT Images 2.5 / GPT-Image-2.5 (ChatGPT Images 2.6 / GPT-Image-2.6 exists) · Seedream 5.0 (Seedream 5.5 exists) · Microsoft MAI-Image-2.5 (MAI Image 2.7 exists)
+> **Removed (superseded):** Seedream 3.0, Seedream 4.0 (5.0 exists) · Imagen 3 (4 exists) · FLUX 1.0 · GPT-4o images early note / ChatGPT Images 2.0 (2.5 exists) · Ideogram (Ideogram 4.0 exists) · reve.art/2.0 (2.1 exists) · FLUX.2 Klein (FLUX 3 Image Klein exists) · ChatGPT Images 2.5 / GPT-Image-2.5 (ChatGPT Images 2.6 / GPT-Image-2.6 exists) · Seedream 5.0 (Seedream 5.5 exists) · Microsoft MAI-Image-2.5 (MAI Image 2.7 exists) · Ming-Image-0.1-Design (Ming-Image-0.2-Design exists)

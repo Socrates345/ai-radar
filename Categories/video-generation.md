@@ -133,6 +133,8 @@ Real-time generative video model enabling live face swap at production quality.
 Live streaming AI diffusion video model.
 
 ### World Generation
+#### [ABot-World 0.5](https://github.com/amap-cvlab/ABot-World) — `11.2026` — `open-source` `research`
+AMAP's action-conditioned world models: Iris (5B, on Wan2.2-5B, open weights on Hugging Face) turns an image into a world you explore in real time with the keyboard and change with text prompts, streaming at 21 FPS on an RTX 5090, while Halo (30B, hosted on Reactor only, no weights) adds synced audio.
 #### [Genie 4](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/) — `10.2026` — `research`
 DeepMind's next interactive world model, adding native audio (ambient sound and dialogue), better photorealism and movement, and Gemini-guided real-time steering; trusted-tester preview, with a waitlist for AI Ultra and the Gemini API. *(supersedes Genie 3)*
 #### [Matrix-Game 4.0](https://github.com/SkyworkAI/Matrix-Game) — `10.2026` — `open-source` `research`

@@ -11,6 +11,8 @@ Bria's third-generation background remover, an 8B model built on Fibo 2.0 that o
 Krea's natural-language image-editing model that changes only the requested elements, with most edits in under 8 seconds at native 2K ($0.06 per image); closed, unlike the open Krea 2 in `image-generation.md`.
 #### [Fibo 2.0](https://huggingface.co/briaai/Fibo-2.0-dev) — `10.2026` — `open-source` `local`
 BRIA's 8B open image editor and generator (non-distilled dev base for fine-tuning) with multi-reference editing of up to four images; CC BY-NC 4.0, non-commercial only.
+#### [AlphaAnything](https://github.com/WLuLi/AlphaAnything) — `10.2026` — `open-source` `research`
+LoRA and alpha-branch adapters that make pretrained generators (FLUX.2, Qwen-Image, Qwen-Image-Edit) output RGBA directly, either generating transparent images from text or splitting an existing image into separate transparent layers, including glass, thin fabric and hair; paper arXiv 2610.32413.
 #### [Lucida](https://github.com/egeorcun/lucida) — `07.2026` — `open-source` `local` `free`
 BiRefNet fine-tune for background removal that preserves glass, camouflage, text, glow, and line art where general-purpose removers fail.
 #### [ReDesign](https://github.com/jintae-00/ReDesign) — `06.2026` — `open-source` `research`
@@ -85,6 +87,8 @@ Interactive face expression and pose editing directly in the browser.
 Versatile AI-powered image editing tool.
 
 ### Image Upscaling
+#### [Kandinsky Image SR 2.0](https://github.com/kandinskylab/kandinsky-image-sr) — `11.2026` — `open-source` `local` `free`
+Kandinsky Lab's MIT-licensed single-transformer image enhancer: ×1 clean-up at native resolution or ×2/×4 upscaling (e.g. 2K to 8K) with an adjustable creativity setting, released in BF16 and GGUF Q8_0.
 #### [Magnific](https://magnific.ai/) — `12.2023` — `online` `paid`
 Best AI image upscaler for documentary accuracy and preserving original photo integrity.
 
