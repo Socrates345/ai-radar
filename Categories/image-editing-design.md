@@ -7,6 +7,10 @@
 Ideogram's multi-turn image editing and generation model, now with native 4K output (not upscaled), up to five reference images and masked Precise Edit, ranked #1 on Rapidata's multi-step image edit benchmark; app and API only, while the open-weight text-to-image model remains Ideogram 4.0 in `image-generation.md`. *(supersedes Ideogram 4.5)*
 #### [Bria RMBG 3.0](https://huggingface.co/briaai/RMBG-3.0) — `11.2026` — `open-source` `local`
 Bria's third-generation background remover, an 8B model built on Fibo 2.0 that outputs a soft alpha matte in 4 diffusion steps; gated weights under CC BY-NC 4.0 (non-commercial), needing roughly 32 GB+ of GPU memory.
+#### [BEN3](https://github.com/PramaLLC/BEN3) — `11.2026` — `open-source` `local` `free`
+BackgroundErase's image and video background remover: the MIT-licensed open model (DINOv3 ViT-B/16 encoder, three candidate masks at 1024×1024) handles hair strands, soft edges and several subjects, while the stronger fusion-network version stays behind their web app and API.
+#### [AnyStitch](https://github.com/cecret3350/AnyStitch) — `11.2026` — `open-source` `research`
+SIGGRAPH Asia 2026 panorama stitcher that places overlapping photos taken from different positions in a shared 3D space (Depth Anything 3) and fills gaps and seams with a FLUX.2-klein-9B LoRA, e.g. 23 photos into a 100+ MP panorama; Apache-2.0 code, LoRA checkpoints and the AnyStitchSyn dataset are released.
 #### [Krea 3](https://www.krea.ai/blog/introducing-krea-3) — `10.2026` — `online` `api` `paid`
 Krea's natural-language image-editing model that changes only the requested elements, with most edits in under 8 seconds at native 2K ($0.06 per image); closed, unlike the open Krea 2 in `image-generation.md`.
 #### [Fibo 2.0](https://huggingface.co/briaai/Fibo-2.0-dev) — `10.2026` — `open-source` `local`
@@ -93,6 +97,8 @@ Kandinsky Lab's MIT-licensed single-transformer image enhancer: ×1 clean-up at 
 Best AI image upscaler for documentary accuracy and preserving original photo integrity.
 
 ### Design & UI Tools
+#### [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) — `12.2026` — `open-source` `local` `free`
+Baidu's MIT-licensed image-to-SVG model (mixture-of-experts, ~0.5B active parameters) that turns even complex images into fully editable vector graphics, with weights on Hugging Face and vLLM inference.
 #### [Claude Design](https://claude.ai) — `04.2026` — `online` `paid`
 Claude's native design generation capabilities — UI, brand, and visual design from prompts.
 #### [QuiverAI](https://quiver.ai/) — `05.2025` — `online`

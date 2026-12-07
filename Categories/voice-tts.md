@@ -3,6 +3,8 @@
 > Personal selection of the best text-to-speech, voice cloning, transcription, and translation tools. Sorted newest first within each section.
 
 ### Text-to-Speech & Voice Cloning
+#### [Higgs TTS 3.1](https://www.boson.ai/blog/higgs-tts-3-1) — `12.2026` — `online` `api`
+Boson AI's TTS for real-time voice agents in 197 languages, with inline tags for emotion, pace and sound effects, voice cloning, and 76 ms from last word to first sound; through Voice Studio and a REST or streaming WebSocket API (OpenAI-SDK compatible), with no open weights announced.
 #### [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) — `11.2026` — `open-source` `local` `free`
 Zyphra's Apache-2.0 sparse-MoE TTS (800M total, 100M active) with zero-shot voice cloning, real-time streaming, and control over accent, age, emotion and pace; runs on a GPU, in the browser via WebGPU, and on phones/laptops through a C++/GGML runtime. *(supersedes Zonos)*
 #### [Haru 4B](https://huggingface.co/higurashi-ai/Haru-4B) — `11.2026` — `open-source` `local`
@@ -13,6 +15,8 @@ Apache-2.0 full-duplex voice model (32B brain, Tag, Flash and E2E builds) that p
 Microsoft AI's first speech-to-speech model for real-time voice agents, which handles interruptions and background noise and hands hard turns to a stronger reasoning model; from $0.01 per audio minute, compatible with the OpenAI Realtime API, in limited preview on Foundry.
 #### [Fish Audio Live 3](https://fish.audio/live3/) — `11.2026` — `online` `api` `paid`
 Fish Audio's full-duplex real-time voice model for voice agents (support calls, bookings, drive-throughs) that you can talk over and interrupt, with voices in 30+ languages; $0.035 per minute until 31.12.2026 (then $0.07), $5 free credit, through their platform, API and Web SDK, no open weights.
+#### [VelvetVoice](https://github.com/ysharma3501/VelvetVoice) — `11.2026` — `open-source` `local` `free`
+Tiny TTS with voice cloning from a few seconds of audio and voice design from a text description, in "small" (~280 MB) and "mini" (~151 MB) bundles that run 2–20× realtime on CPU and 60–600× on GPU; Apache-2.0 code, CC-BY-4.0 weights.
 #### [Dessa](https://block.xyz/dessa) — `10.2026` — `local`
 Block's full-duplex speech-to-speech conversational model, trained only on human speech (no text or pretrained models), that listens and talks at the same time; runs locally on a MacBook Pro M4 Max or better; waitlist only for now.
 #### [Fish Audio Drama 3](https://huggingface.co/fishaudio/drama-3) — `10.2026` — `local` `api`
@@ -27,6 +31,8 @@ Ant Group's open-weights speech generation model (0.5B dense, plus a 7.9B-total/
 ElevenLabs' new-architecture flagship TTS — wider emotional range, stable speaker identity across regenerations, Professional Voice Clones restored, 90+ languages; ships with a v4 Turbo variant (~100ms latency) for voice agents, and debuted #1 on Artificial Analysis' speech arena. *(supersedes ElevenLabs v3)*
 #### [AuK](https://github.com/Tencent-Hunyuan/AuK) — `09.2026` — `open-source` `local` `free`
 Tencent Hunyuan/SJTU's 1.5B open-source foundational model unifying speech generation, editing, enhancement/separation, and paralinguistic/acoustic editing via natural-language instructions; distilled AuK-Flash variant for 4-step fast inference.
+#### [Gemini 3.8 Flash TTS](https://aistudio.google.com/docs/models/gemini-3.8-flash-tts) — `09.2026` — `online` `api` `freemium`
+Google's flagship expressive TTS for 130+ languages with multi-speaker dialogue, inline vocal tags (laughs, sighs, pauses), voice design from a text description and consent-based voice replication from a reference recording; through the Gemini API and AI Studio with a free tier, plus a cheaper Flash-Lite TTS variant. *(supersedes Google Gemini TTS)*
 #### [IndexTTS-2.5](https://huggingface.co/IndexTeam/IndexTTS-2.5) — `08.2026` — `local` `free`
 Zero-shot voice-cloning TTS model (0.8B params) updating IndexTTS2 with Japanese/Spanish/Arabic support, faster inference, and improved phonetic/speed control. *(supersedes IndexTTS2)*
 #### [GPT-Live](https://openai.com/index/introducing-gpt-live/) — `07.2026` — `online` `free`
@@ -45,8 +51,6 @@ OpenAI's first realtime voice model with GPT-5-class reasoning — listens, reas
 Open-source TTS with zero-shot voice cloning, polyglot voice generation, and scene-aware environmental audio; extracted from LTX 2.3.
 #### [Dramabox](https://huggingface.co/ResembleAI/Dramabox) — `05.2026` — `open-source` `research`
 Dramatic, expressive TTS with full emotion control via text prompts; optional voice cloning from a 10-second reference audio clip.
-#### [Google Gemini TTS](https://ai.google.dev/gemini-api/docs/speech-generation) — `04.2026` — `online`
-Google's Gemini-integrated text-to-speech model.
 #### [Microsoft VibeVoice](https://github.com/microsoft/VibeVoice) — `04.2026` — `open-source` `local` `free`
 Microsoft's voice generation model; also available as a 0.5B realtime variant.
 #### [StepAudio EditX](https://stepaudiollm.github.io/step-audio-editx/) — `03.2026` — `open-source` `research`
@@ -91,6 +95,8 @@ Lightweight open-source TTS model (82M parameters).
 Generate a video of yourself speaking in 100+ languages from a single recording.
 
 ### Speech-to-Text & Transcription
+#### [MAI-Transcribe 2.5](https://microsoft.ai/news/mai-transcribe-2-5/) — `12.2026` — `online` `api` `paid`
+Microsoft's speech recognition update: an hour of audio in under 6 seconds for $0.10, 65 languages with auto-detection, keyword biasing for up to 10,000 terms, and 23% lower word error rate than MAI-Transcribe-2; on Foundry, OpenRouter and Vercel AI Gateway. *(supersedes MAI-Transcribe-2)*
 #### [Inworld Voice Isolator](https://github.com/inworld-ai/voice-isolator) — `11.2026` — `open-source` `local` `free`
 Inworld's Apache-2.0 speech denoiser that strips background noise, music and other voices at 48 kHz, as an offline model plus a streaming one with 63 ms of algorithmic latency; runs on CUDA, Apple silicon or CPU.
 #### [Whistle](https://cactuscompute.com/blog/whistle) — `10.2026` — `open-source` `local` `free`
@@ -101,8 +107,6 @@ Conway Research's on-device speech-to-text model built from NVIDIA Parakeet (CC-
 NVIDIA's open-weight (OpenMDW-1.1) 30B-A4B offline speech model for up to one hour of audio in 40 languages, with speaker attribution, word timestamps, speech translation and audio Q&A.
 #### [Phonon-2](https://github.com/fermionresearch/phonon) — `09.2026` — `open-source` `local` `free`
 Fermion Research's 164MB English speech-to-text model — Parakeet TDT 0.6B v3 quantized to ~2.1 bits/weight while matching its 2.5GB teacher (5.21% average WER, below Whisper large-v3-turbo); transcribes an hour of audio in ~20s on a MacBook Air.
-#### [MAI-Transcribe-2](https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/) — `09.2026` — `online` `api` `paid`
-Microsoft's fastest/cheapest speech recognition model — speaker diarization, word-level timestamps, 60-language support, code-switching, and keyword biasing; $0.10/hour introductory pricing via Foundry, MAI Playground, and OpenRouter. *(supersedes MAI-Transcribe-1)*
 #### [Confucius4-R2T2](https://github.com/netease-youdao/Confucius4-R2T2) — `09.2026` — `open-source` `local` `free`
 NetEase Youdao's lightweight 1.7B streaming ASR model — true real-time recognition (not just fast batch transcription) with configurable 80ms–2s chunks and accuracy close to offline ASR; light enough for local deployment.
 #### [Gemini 3.5 Transcribe](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/) — `08.2026` — `api` `online` `paid` `platform`
@@ -127,12 +131,12 @@ Natural conversational AI with customizable roles and voices.
 NVIDIA's fully open-source transcription model — transcribes 60 minutes of audio in under 1 second.
 
 ### Translation
+#### [Gemini 4 Live / Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) — `12.2026` — `online` `api`
+Google's real-time voice models: Gemini 4 Live answers in 0.39 s (3× faster than Gemini 3.8 Live), can react on its own to what it sees through the camera and offers 2,000+ preset voices, while Gemini 4 Live Translate covers 70+ languages with under 2 s start latency; in the Gemini app, Google Translate, Meet, AI Studio and the Live API. *(supersedes Gemini 3.5 Live Translate)*
 #### [Hy-MT3](https://github.com/Tencent-Hunyuan/Hy-MT3) — `11.2026` — `open-source` `local`
 Tencent Hunyuan's open translation models for 102 languages (1.8B, 7B and 30B-A3B, plus FP8 and GGUF builds), with control over tone, style and terminology and tuning for video game localization. *(supersedes Hunyuan MT (HY-MT) and HY-MT 1.5)*
 #### [Hy-SimulMT](https://github.com/Tencent-Hunyuan/Hy-SimulMT) — `10.2026` — `open-source` `local`
 Tencent Hunyuan's real-time simultaneous Chinese↔English speech translation (30B-A3B) that outputs translated text and speech, with optional real-time voice cloning.
-#### [Gemini 3.5 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/) — `06.2026` — `online` `freemium`
-Google's real-time speech translation across 70+ languages, preserving intonation and pacing; live in Google Translate, Meet, and the Gemini Live API.
 #### [Qwen3.8-LiveTranslate](https://qwen.ai/blog?id=qwen3.8-livetranslate) — `09.2026` — `online`
 Alibaba's next-gen real-time simultaneous interpretation model — Hybrid-MoE Thinker-Talker architecture cuts average lag (LAAL) from 2.8s to 2.3s across 60 languages, preserving speaker timbre and handling multi-speaker diarization. *(supersedes Qwen3.5 LiveTranslate)*
 #### [GPT-Realtime-Translate](https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/) — `05.2026` — `online` `api`
@@ -144,5 +148,5 @@ Small multimodal translation model.
 #### [Higgs Audio v2](https://www.boson.ai/blog/higgs-audio-v2) — `07.2025` — `online`
 Real-time speech-to-speech translation — speak in one language, be heard in another.
 
-> **Removed (superseded):** ElevenLabs v1/v2/v3 (v4 exists) · IndexTTS2 (2.5 exists) · MAI-Transcribe-1 (2 exists) · Qwen3.5 LiveTranslate (3.8 exists) · Audio8-TTS-Preview-0.1b (Audio8-TTS-Realistic-Air exists) · Zonos (ZONOS3-Mini exists) · Hunyuan MT (HY-MT) (Hy-MT3 exists) · HY-MT 1.5 (Hy-MT3 exists)
+> **Removed (superseded):** ElevenLabs v1/v2/v3 (v4 exists) · IndexTTS2 (2.5 exists) · MAI-Transcribe-1 (2 exists) · Qwen3.5 LiveTranslate (3.8 exists) · Audio8-TTS-Preview-0.1b (Audio8-TTS-Realistic-Air exists) · Zonos (ZONOS3-Mini exists) · Hunyuan MT (HY-MT) (Hy-MT3 exists) · HY-MT 1.5 (Hy-MT3 exists) · MAI-Transcribe-2 (MAI-Transcribe 2.5 exists) · Gemini 3.5 Live Translate (Gemini 4 Live / Gemini 4 Live Translate exists) · Google Gemini TTS (Gemini 3.8 Flash TTS exists)
 > **Moved:** Seaweed 7B → `video-generation.md` *(video generation model, not audio)*

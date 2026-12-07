@@ -57,6 +57,8 @@ Open-source AI singing voice generation model.
 Diffusion-based rhythm and singing generation.
 
 ### Video / Image to Audio
+#### [Seed Audio 1.5](https://seed.bytedance.com/en/seedaudio1_5) — `11.2026` — `online` `api`
+ByteDance Seed's audio model that generates dialogue, music and sound effects from text, audio or a silent video, dubs speech into 30+ languages while keeping the voice, splits output into separate voice, SFX and ambience tracks, and generates up to 6 minutes at once; on Dreamina/Jimeng, CapCut and the Volcano Engine API, no open weights.
 #### [WavFlow](https://facebookresearch.github.io/WavFlow/) — `05.2026` — `open-source` `research`
 Meta's video-to-audio generation model — synthesizes synchronized sound effects and ambient audio conditioned on video content.
 #### [Meta SAM Audio](https://github.com/facebookresearch/sam-audio) — `12.2025` — `open-source` `research`

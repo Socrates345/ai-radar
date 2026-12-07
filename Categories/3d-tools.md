@@ -49,6 +49,8 @@ NVIDIA's explorable generative 3D worlds.
 Image-to-interactive-3D world generation.
 
 ### 3D Asset Generation
+#### [HY3D 3.6](https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/) — `11.2026` — `online` `api` `freemium`
+Tencent's native 3D asset generator focused on high-poly geometry and PBR textures with cleaner part boundaries, aimed at characters, clothing and props; five free generations a day in the Hunyuan 3D Creation Engine, or through the Tencent Cloud TokenHub API.
 #### [Tripo P2.0 Preview](https://www.tripo3d.ai/blog/tripo-p2-0-preview) — `08.2026` — `online` `freemium` `api`
 Tripo AI's preview release of native quad-topology 3D mesh generation (up to 50K triangles/25K quads) aimed at game-ready, riggable assets.
 #### [Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD) — `07.2026` — `open-source` `local` `free`

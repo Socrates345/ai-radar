@@ -3,6 +3,8 @@
 > Foundation model rankings change daily — this file focuses on niche models, novel architectures, and notable local options rather than tracking the general leaderboard. For live benchmarks see the resources section below.
 
 ### Notable & Niche Models
+#### [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — `12.2026` — `open-source` `local` `free`
+Alibaba's Apache-2.0 multimodal MoE (35B total, 3B active, plus a 20B n-gram embedding) with image and video input and a native 1M-token context; ~114 GB at BF16, with many community quantizations on Hugging Face. *(supersedes Qwen3.8-27B)*
 #### [Inkling 2 Small](https://huggingface.co/thinkingmachines/Inkling-2-Small) — `11.2026` — `open-source` `api`
 Thinking Machines Lab's Apache-2.0 MoE (594B total/17B active) with text and image input and variable effort, scoring 31 on the AA Intelligence Index and identifying three wines from a single photo in 19 of 20 blind trials; also on Tinker for fine-tuning and sampling. Listed alongside Inkling, which stays as the larger first-generation model.
 #### [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) — `10.2026` — `open-source` `api`
@@ -23,8 +25,6 @@ Cactus Compute's sliceable 8–29MB automation foundation model (25–121M param
 Google Research's 330M-param zero-shot time-series foundation model — multivariate forecasting in a single forward pass, incorporating historical features and known future events; non-commercial license on pretrained weights.
 #### [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) — `08.2026` — `open-source` `free` `api`
 Zhipu AI's coding/agentic-focused post-training upgrade of GLM-5 (744B total/~40B active MoE, 200K context); +50% on Z.ai's internal Code Bench, 6.2x jump on Terminal-Bench 3.0. *(supersedes GLM-5.2)*
-#### [Qwen3.8-27B](https://www.alibabacloud.com/blog/alibaba-unveils-qwen3-8-27b-and-releases-weights-of-qwen3-8-flagship-model_603463) — `08.2026` — `open-source` `local` `free`
-27.78B-parameter multimodal (text/image/video) model with a 262K-token context, optimized for coding/reasoning/long-horizon agentic tasks; runs locally on ~24GB VRAM consumer GPUs.
 #### [Inkling](https://thinkingmachines.ai/news/introducing-inkling/) — `07.2026` — `open-source` `free`
 Thinking Machines Lab's open-weight MoE multimodal transformer (975B total/41B active params, 1M-token context, 45T training tokens), with a lighter Inkling-Small (12B active) variant.
 #### [AMD Instella-MoE](https://rocm.blogs.amd.com/artificial-intelligence/instella-moe/README.html) — `07.2026` — `open-source` `local` `research` `free`
@@ -105,4 +105,4 @@ SUTD's open multilingual LLM supporting 25+ languages covering 90% of global spe
 | Real-SWE | [realswe.withspecific.com](https://realswe.withspecific.com/) | SWE benchmark on private, real-world enterprise codebases (uses Claude Code as harness) |
 
 > **Entries moved to other files:** openclaude, Odysseus, OpenServ → `ai-agents.md` (agent tools belong there, not here)
-> **Removed (superseded):** Bonsai 27B (Bonsai 2 27B exists) · Kimi K3 (K3.1 Pro exists)
+> **Removed (superseded):** Bonsai 27B (Bonsai 2 27B exists) · Kimi K3 (K3.1 Pro exists) · Qwen3.8-27B (Qwen4-35B-A3B exists)
