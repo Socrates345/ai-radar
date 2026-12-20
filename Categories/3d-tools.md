@@ -49,6 +49,14 @@ NVIDIA's explorable generative 3D worlds.
 Image-to-interactive-3D world generation.
 
 ### 3D Asset Generation
+#### [Dust 9B](https://sandflow.ai/dust/) — `12.2026` — `local` `free`
+Sandflow's open-weight models (2B, 4B and 9B) that write a 3D object as editable Python code from text, images or dimensioned drawings, so each part's size, material and geometry can be changed afterwards; ComfyUI nodes available, weights are CC BY-NC 4.0, non-commercial.
+#### [Comfy Tatami](https://comfy.org/comfy-tatami) — `12.2026` — `open-source` `local` `free`
+ComfyUI's first open-weight model (Apache-2.0), which turns one texture image into five PBR maps: base colour, normal, height, roughness and ambient occlusion.
+#### [USDCraft v2](https://github.com/NVlabs/USDCraft) — `12.2026` — `open-source` `research`
+NVIDIA's Apache-2.0 agent framework that turns an image or text prompt into simulation-ready URDF/USD assets with rigid, cloth, soft, cable and liquid parts, then tests how they behave.
+#### [Seed3D 3.0](https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control) — `12.2026`
+ByteDance Seed's image-to-3D model that takes one to six reference images, with geometry up to 4K, PBR textures up to 8K, five detail levels and automatic splitting into editable parts; the BytePlus API is scheduled but not live yet.
 #### [HY3D 3.6](https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/) — `11.2026` — `online` `api` `freemium`
 Tencent's native 3D asset generator focused on high-poly geometry and PBR textures with cleaner part boundaries, aimed at characters, clothing and props; five free generations a day in the Hunyuan 3D Creation Engine, or through the Tencent Cloud TokenHub API.
 #### [Tripo P2.0 Preview](https://www.tripo3d.ai/blog/tripo-p2-0-preview) — `08.2026` — `online` `freemium` `api`
@@ -135,6 +143,10 @@ Feed-forward 4K textured Gaussian splatting reconstruction.
 Convert photos into a 3D point cloud.
 
 ### Character, Rigging & Animation
+#### [Humanoit](https://github.com/azakhary/humanoit) — `12.2026` — `open-source` `local` `free`
+MIT-licensed 3D character editor in the browser for shaping face, body, hair and clothing in one project, with cloth simulation through a local companion program, then posing, animating and exporting the character.
+#### [Neural Deformable Optimizer (NeDO)](https://github.com/zhojyu/nedo) — `12.2026` — `open-source` `local` `free` `research`
+Apache-2.0 learned physics solver (~110K parameters) that simulates layered clothing and soft objects without them passing through each other; code, training code and a checkpoint are released.
 #### [UniMate](https://github.com/Friedrich-M/UniMate) — `09.2026` — `open-source` `free`
 Princeton/UC Berkeley/MIT's unified motion model — animates arbitrary skeletons (bipedal, quadrupedal, avian, marine, insectoid...) from a rigged 3D asset + text prompt, with no per-skeleton retraining; ships with the 13K-sequence UniML3D dataset.
 #### [TERRA](https://github.com/amathislab/terra) — `09.2026` — `open-source` `research`

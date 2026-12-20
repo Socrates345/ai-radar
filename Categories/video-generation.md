@@ -3,18 +3,22 @@
 > Personal selection of the best video generation tools at their respective release dates. Sorted newest first within each section.
 
 ### Text-to-Video
+#### [Muse Video 2](https://research.meta.ai/blog/muse-video2-and-image2) — `12.2026` — `online` `api` `paid`
+Meta's video model for clips up to 30 seconds with audio, which takes image, video and audio references and edits or extends existing footage; $0.08 per second through the API.
+#### [Seedance 2.6](https://dreamina.capcut.com/seedance/seedance-2-6) — `12.2026` — `online` `paid`
+ByteDance's video model for 4–30 second clips with audio, up to 4K on eligible accounts and up to 50 references (30 images, 10 videos, 10 audio), plus a cheaper Flash version. *(supersedes Seedance 2.5)*
+#### [HappyWan](https://www.happywan.com/) — `12.2026` — `online` `api`
+Alibaba's video model for text-to-video, image-to-video and editing, with clips up to 45 seconds including audio and up to 70 image, video and audio references.
+#### [FLUX 3.1 Video](https://bfl.ai/blog/flux-3-1-video) — `12.2026` — `online` `api` `paid`
+Black Forest Labs' video model with sound that combines image, video and audio references to keep characters and products consistent, in fast and quality settings; no open weights. *(supersedes FLUX 3 Video)*
+#### [Kling 4.5 Preview](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access) — `12.2026` — `online` `paid`
+Kuaishou's video model preview with single clips up to 45 seconds including dialogue, music and effects at 1080p, plus a cheap 480p draft mode. *(supersedes Kling 4.0)*
 #### [Dreamverse Harness](https://github.com/fastvideo-project/dreamverse-harness) — `11.2026` — `open-source` `local` `free`
 Hao AI Lab's MIT-licensed agent harness for making films locally on FastVideo: an agent breaks down the script, locks character references, plans shots and schedules them across models, all on a canvas and timeline with versioned undo/redo, and you can plug in your own models through provider plugins.
-#### [Kling 4.0](https://kling.ai/) — `10.2026` — `online`
-Kuaishou's video model update with single clips up to 30 s, 4K/1080p 10-bit HDR output and up to 15 multimodal references, plus a faster Flash variant. *(supersedes Kling 3.0)*
 #### [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) — `08.2026` — `open-source` `local` `free`
 Lightricks' 22B-parameter open-weight audio-video diffusion transformer; fastest open-source video generator at release, with native multishot scenes and 4K HDR output. *(supersedes LTX-2.3)*
 #### [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) — `08.2026` — `open-source` `local` `free`
 MiniMax's general-purpose multimodal video model (33B params, open weights) — ranks top-3 across text-to-video, image-to-video, and video editing on Artificial Analysis; ships with a distilled FastH3 variant for faster inference.
-#### [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) — `07.2026` — `online` `paid`
-ByteDance's top-tier commercial video generation model; adds one-take 30-second generation and multimodal referencing across up to 30 images, 10 videos, and 10 audio clips. *(supersedes Seedance 2.0)*
-#### [FLUX 3 Video](https://bfl.ai/blog/flux-3-video) — `07.2026` — `online`
-Black Forest Labs' single "Self-Flow" backbone generating up to 20-second video with natively synced audio; currently early-access/waitlist only.
 #### [MobileWan](https://qualcomm-ai-research.github.io/MobileWan/) — `07.2026` — `open-source` `local` `research`
 Qualcomm's on-device video diffusion system — runs a 5B-parameter model directly on consumer mobile hardware.
 #### [Warp-as-History](https://yyfz.github.io/warp-as-history/) — `05.2026` — `open-source` `research`
@@ -121,6 +125,8 @@ NVIDIA research model for image-to-3D controllable video generation.
 Production API for MiniMax image-to-video generation.
 
 ### Live & Streaming Video
+#### [LocAvatar](https://github.com/locraftapp/locavatar) — `12.2026` — `local`
+C++/CUDA runtime that runs real-time avatar, virtual try-on and character-swap models (Vidu S3, SenseNova Realita, WearAct, Loxi-Edit) on a single NVIDIA GPU with FP8 packs.
 #### [Apple FastFrames](https://github.com/apple-aiml-research/ml-fastframes) — `11.2026` — `open-source` `research`
 Apple's autoregressive video diffusion models (FastFrames-S 1.3B, FastFrames-L 14B) that generate 480p video at interactive latency (36 ms per frame for the 1.3B model on one B200), by swapping KV-cache updates and VAE decoding for lightweight alternatives; paper arXiv 2611.23226.
 #### [LeapTalk](https://zhangrongxiang.github.io/leaptalk-page/) — `08.2026` — `open-source` `local` `research`
@@ -159,4 +165,4 @@ Single-stream architecture for fast audio-video generative human content.
 Generates dynamic human scenes using a multimodality-conditioned framework supporting audio, video, and image inputs.
 
 > **Entries moved to other files:** Google Whisk, Nano Banana 2 → `image-generation.md` *(image models, not video)* · WildDet3D, WorldLabs, Genie 2 → `3d-tools.md` · MV-Adapter, FLOAT → `image-generation.md` · FLUX Kontext LoRA → `image-editing-design.md` · Remotion → `general-tools.md` · STAR, SVFR, VideoAnyDoor, TrajectoryVrafter, TurboDiffusion, KREA AI, Edit-Yourself → `video-editing.md` · Civitai → `finetuning-lora.md`
-> **Removed (superseded):** Kling 3.0 (4.0 exists) · Genie 3 (Genie 4 exists) · Gemini Omni (Gemini Omni 1.2 Flash exists) · Heygen Avatar IV (HeyGen Avatar 6 exists)
+> **Removed (superseded):** Kling 3.0 (4.0 exists) · Genie 3 (Genie 4 exists) · Gemini Omni (Gemini Omni 1.2 Flash exists) · Heygen Avatar IV (HeyGen Avatar 6 exists) · Seedance 2.5 (Seedance 2.6 exists) · FLUX 3 Video (FLUX 3.1 Video exists) · Kling 4.0 (Kling 4.5 Preview exists)
