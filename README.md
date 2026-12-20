@@ -99,7 +99,7 @@ Your side of the workflow stays the same as always:
 Run `/videos` (defined in `.claude/commands/videos.md`) to skip watching long AI news videos:
 
 1. Paste YouTube URLs under `## Queue` in `videos.md` (gitignored).
-2. For each video, it pulls the description, chapters and auto-caption transcript (`.claude/scripts/yt_fetch.py`). The AI Search lists every tool in its description; for MrEflow, tools are found in the transcript and looked up on [FutureTools](https://futuretools.io) for the official link, pricing and whether it's a Matt's Pick (`.claude/scripts/ft_lookup.py`).
+2. For each video, it pulls the description, chapters and auto-caption transcript (`.claude/scripts/yt_fetch.py`). Weekly news videos keep the full transcript; any other video is shortened to about 1,200 words, with the full text saved next to it. The AI Search lists every tool in its description; for MrEflow, tools are found in the transcript and looked up on [FutureTools](https://futuretools.io) for the official link, pricing and whether it's a Matt's Pick (`.claude/scripts/ft_lookup.py`).
 3. Every mention is checked against `Categories/` and `new inputs.md`, then scored against `radar-data/interest-profile.md` (your taste: niche domains, open/local, fits an RTX 4060, skip robotics/bio/closed frontier LLMs/creator SaaS).
 4. Picks are verified (link, `MM.YYYY` date, tags, target section) and appended to `new inputs.md` under `## From videos <date>` as ranked, ready-to-merge entries, each with a "why you" line and a timestamped link to the moment in the video. Skipped and already-listed tools are named on one line each, so nothing disappears unseen.
 
@@ -121,13 +121,17 @@ Both steps also run by themselves every Sunday, on this PC, in the dev container
 
 Then review `git diff Categories/` and commit: the weekly run never touches git. If the PC was off on Sunday, both steps run at your next login, and the merge still waits until 2 hours after `/videos` finished.
 
-**Permissions.** Background Claude gets only an explicit list, set in `weekly.sh`, and everything else is refused: read the repo; edit `Categories/*.md`, `new inputs.md`, `videos.md`, `radar-data/videos-state.json` and `radar-data/interest-profile.md`; write the two run summaries in `radar-data/`; run the three helper scripts; WebFetch and WebSearch (no curl). Reads outside this repo are refused, and git is always denied, and each run is capped at $5. The run's data lives in `radar-data/` (gitignored) rather than `.claude/`, because Claude Code won't let an unattended run write in `.claude/`.
+**Permissions.** Background Claude gets only an explicit list, set in `weekly.sh`, and everything else is refused: read the repo; edit `Categories/*.md`, `new inputs.md`, `videos.md`, `radar-data/videos-state.json` and `radar-data/interest-profile.md`; write the two run summaries and `videos-update.json` in `radar-data/`; run the four helper scripts; WebFetch and WebSearch (no curl). Reads outside this repo are refused, and git is always denied, and each run is capped at $5. The run's data lives in `radar-data/` (gitignored) rather than `.claude/`, because Claude Code won't let an unattended run write in `.claude/`.
+
+**Cost.** Runs are meant to use the Claude plan's allowance, not an API key. The dollar figures in the logs are the same tokens at API list prices, and the $5 cap counts against them. To keep usage low, `/videos` runs on Sonnet, web-fetch helpers run on Haiku (both set in `weekly.sh`), `/videos` uses the cheaper 5-minute prompt cache, and the state file is read and updated through `.claude/scripts/state_tool.py` instead of being loaded whole. Estimate: $0.45–0.85 for a normal week, not yet confirmed by a real run.
 
 **Setup, once:**
 
 1. Alerts: copy `deploy/weekly.env.example` to `radar-data/weekly.env`, set a random ntfy topic, subscribe to it in the ntfy app, then test from the container with `bash .claude/scripts/weekly.sh notify-test`.
 2. Tasks: from PowerShell in the repo folder, `powershell -ExecutionPolicy Bypass -File deploy\windows\register-tasks.ps1`. It prints how to run a step now, check status and remove the tasks.
 3. Start the container at boot (optional, the tasks start it anyway): tick *Start Docker Desktop when you sign in to your computer* in Docker Desktop's settings, and add `"runArgs": ["--restart=unless-stopped"]` to `.devcontainer/devcontainer.json`, then rebuild the container once.
+
+If YouTube refuses a fetch ("confirm you're not a bot"), the run stops asking, and the blocked videos stay under `## Queue` in `videos.md` for the next run.
 
 Logs and backups of `new inputs.md` / `videos.md` from before each step are kept in `radar-data/logs/` (newest 30).
 

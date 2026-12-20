@@ -1,4 +1,7 @@
-.claude/
+.claude/*
+!.claude/scripts/
+!.claude/commands/
+__pycache__/
 todo.md
 new inputs.md
 videos.md
