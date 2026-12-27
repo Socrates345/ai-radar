@@ -97,6 +97,8 @@ Luma AI's video generation and modification platform; standout tool for editing 
 Meituan LongCat's audio-driven avatar model built on LongCat-Video: one photo plus an audio track becomes a talking video with natural expressions, lip sync and hand/body motion, with less error build-up over long takes than 1.5; weights on Hugging Face.
 #### [HeyGen Avatar 6](https://www.heygen.com/research/avatar-6-model) — `11.2026` — `online`
 HeyGen's photo-to-talking-video model with no length limit (demos run 25–28 minutes in one continuous generation) at native 2K, plus gesture prompts, multi-speaker dialogue and word-level edits of existing talking videos. *(supersedes Heygen Avatar IV)*
+#### [LobbyClip](https://www.lobbyclip.com/) — `10.2026` — `online` `paid`
+Template-based short AI duo videos from two photos of friends, couples, or pets, paid per video without a subscription.
 #### [VanAsT](https://hyunsoocha.github.io/vanast/) — `04.2026` — `open-source` `research`
 Virtual try-on with full human image animation.
 #### [WildActor](https://wildactor.github.io/) — `03.2026` — `open-source` `research`
